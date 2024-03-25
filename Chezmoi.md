@@ -6,6 +6,10 @@ In short, chezmoi is a tool to manage dotfiles accros multiple devices.
 
 # How to use chezmoi
 
+If you never used it on your machine, use `chezmoi init` in order to create chezmoi source directory and git repository.
+
+Pull and apply the updates with `chezmoi update`
+
 Edit your dotfiles as you would normally. When you are done, you can use
 
 ```chezmoi add </path/to/file>```
