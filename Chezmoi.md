@@ -18,3 +18,4 @@ chezmoi add </path/to/file>
 
 Example : `chezmoi add ~/.config/nvim`
 
+For any other operation have a gander at the [documentation](https://www.chezmoi.io/user-guide/daily-operations/)
