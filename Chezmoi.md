@@ -10,3 +10,5 @@ Edit your dotfiles as you would normally. When you are done, you can use
 
 ```chezmoi add </path/to/file>```
 
+Example : `chezmoi add ~/.config/nvim`
+
