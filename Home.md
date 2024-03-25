@@ -1,4 +1,4 @@
-# Welcome to the Dotfiles wiki!
+# Welcome to my dotfiles wiki!
 
 - What is and how to use [chezmoi](https://www.chezmoi.io/)
 - Nvim config
