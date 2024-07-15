@@ -18,4 +18,8 @@ chezmoi add </path/to/file>
 
 Example : `chezmoi add ~/.config/nvim`
 
+Then you will be prompted to enter a commit message (optional).
+
+When you are done, press enter and then the changes are automatically commited and pushed.
+
 For any other operation have a gander at the [documentation](https://www.chezmoi.io/user-guide/daily-operations/)
