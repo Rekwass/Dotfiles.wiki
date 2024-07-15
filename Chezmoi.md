@@ -10,7 +10,7 @@ If you never used it on your machine, use `chezmoi init` in order to create chez
 
 Pull and apply the updates with `chezmoi update`
 
-Edit your dotfiles as you would normally. When you are done, you can use
+Edit your dotfiles as you would normally. When you are done, you can use:
 
 ```txt
 chezmoi add </path/to/file>
@@ -21,5 +21,15 @@ Example : `chezmoi add ~/.config/nvim`
 Then you will be prompted to enter a commit message (optional).
 
 When you are done, press enter and then the changes are automatically commited and pushed.
+
+In order to remove a file from `chezmoi` use the `forget` command:
+
+```txt
+chezmoi forget </path/to/file>
+```
+
+Example : `chezmoi forger ~/.config/nvim/init.vim`
+
+Then you will be prompted whether to delete the file or not and then enter a commit message (optional).
 
 For any other operation have a gander at the [documentation](https://www.chezmoi.io/user-guide/daily-operations/)
