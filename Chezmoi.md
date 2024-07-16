@@ -28,7 +28,7 @@ In order to remove a file from `chezmoi` use the `forget` command:
 chezmoi forget </path/to/file>
 ```
 
-Example : `chezmoi forger ~/.config/nvim/init.vim`
+Example : `chezmoi forget ~/.config/nvim/init.vim`
 
 Then you will be prompted whether to delete the file or not and then enter a commit message (optional).
 
